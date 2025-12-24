@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Salary Analysis</title>
+</head>
+<body>
+    <h1>Employee Salary Analysis</h1>
+
+    <h2>Employee Details</h2>
+    <table border="1" cellpadding="5">
+        <tr>
+            <th>Employee ID</th>
+            <th>Salary</th>
+        </tr>
+        {% for i in range(employee_ids|length) %}
+        <tr>
+            <td>{{ employee_ids[i] }}</td>
+            <td>{{ salaries[i] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+    <h2>Salary Statistics</h2>
+    <p><b>Average Salary:</b> {{ avg_salary }}</p>
+    <p><b>Highest Salary:</b> {{ max_salary }}</p>
+    <p><b>Lowest Salary:</b> {{ min_salary }}</p>
+
+    <h2>Salary Distribution</h2>
+   
+</body>
+</html>
